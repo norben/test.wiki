@@ -20,3 +20,4 @@ those are horizontal rule !
 ___
 
 [GitHub](https://github.com/)
+[GitHub|https://github.com/]
