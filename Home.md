@@ -19,5 +19,5 @@ Welcome to the test wiki!
 those are horizontal rule !
 ___
 
-[[GitHub|https://github.com/]]
+[[Header|HEADER]]
 [GitHub](https://github.com/)
