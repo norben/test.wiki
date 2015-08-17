@@ -19,5 +19,5 @@ Welcome to the test wiki!
 those are horizontal rule !
 ___
 
-[[Test|Page de test]]
+[[Test|Page de test]]  
 [GitHub](https://github.com/)
