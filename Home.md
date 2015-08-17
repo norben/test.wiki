@@ -6,6 +6,8 @@ Welcome to the test wiki!
 - ordered
 + list
 
+1 ordered
+2 list
 
 > quote
 
