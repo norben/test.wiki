@@ -20,5 +20,4 @@ those are horizontal rule !
 ___
 
 [[Test|Page de test]]
-
 [GitHub](https://github.com/)
