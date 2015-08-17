@@ -15,8 +15,7 @@ Welcome to the test wiki!
       echo "toto"
     done
 
-this is an 
 ***
-horizontal rule 
-***
-!
+those are horizontal rule !
+___
+
